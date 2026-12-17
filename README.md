@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/anweshadas1302-coder/leetcode-solutions/tree/master/0066-plus-one) |
 | [0136-single-number](https://github.com/anweshadas1302-coder/leetcode-solutions/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/anweshadas1302-coder/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/anweshadas1302-coder/leetcode-solutions/tree/master/0217-contains-duplicate) |
@@ -12,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/anweshadas1302-coder/leetcode-solutions/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/anweshadas1302-coder/leetcode-solutions/tree/master/0189-rotate-array) |
 ## Two Pointers
 |  |
